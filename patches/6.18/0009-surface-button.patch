@@ -1,4 +1,4 @@
-From 78a2bd13dafc7b17e2d06564870f085071209ec4 Mon Sep 17 00:00:00 2001
+From cbdf97e98dc796240f0f037f3a2a9ca18821efec Mon Sep 17 00:00:00 2001
 From: Sachi King <nakato@nakato.io>
 Date: Tue, 5 Oct 2021 00:05:09 +1100
 Subject: [PATCH] Input: soc_button_array - support AMD variant Surface devices
@@ -75,7 +75,7 @@ index f08e29af5..918a81ca9 100644
 -- 
 2.56.1
 
-From fb3972ae8e82f1564d829da3c94230ec8c2117fd Mon Sep 17 00:00:00 2001
+From bbdb9fc0912b91dbbf20662718b32a0195e5bd8d Mon Sep 17 00:00:00 2001
 From: Sachi King <nakato@nakato.io>
 Date: Tue, 5 Oct 2021 00:22:57 +1100
 Subject: [PATCH] platform/surface: surfacepro3_button: don't load on amd
